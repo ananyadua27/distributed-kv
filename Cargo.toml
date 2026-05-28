@@ -1,0 +1,23 @@
+[package]
+name = "distributed-kv"
+version = "0.1.0"
+edition = "2021"
+description = "A small key-value store with durable storage, consistent hashing, and a deterministic network simulator"
+license = "MIT"
+
+[lib]
+name = "kv"
+path = "src/lib.rs"
+
+[dependencies]
+tokio  = { version = "1", features = ["full"] }
+serde  = { version = "1", features = ["derive"] }
+bincode   = "1"
+thiserror = "1"
+bytes     = "1"
+crc32fast = "1"
+rand      = "0.8"
+tracing              = "0.1"
+
+[dev-dependencies]
+tempfile = "=3.3.0"
