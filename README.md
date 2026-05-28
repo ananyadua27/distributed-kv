@@ -1,7 +1,5 @@
 # distributed-kv
-A Rust key-value store project focused on readable storage internals and
-distributed-systems testing ideas.
-
+A Rust key-value store project focused on storage internals and distributed-systems testing ideas.
 - a durable storage engine with WAL, MemTable, and immutable SSTables
 - a consistent hash ring for key-to-node placement
 - a deterministic network simulator for drop, delay, partition, reorder, and crash tests
